@@ -1,0 +1,23 @@
+id,name,color,type,price_per_stem
+1,Mawar Merah,Merah,Mawar,25000
+2,Mawar Putih,Putih,Mawar,25000
+3,Mawar Pink,Pink,Mawar,25000
+4,Lily Putih,Putih,Lily,30000
+5,Lily Pink,Pink,Lily,32000
+6,Tulip Kuning,Kuning,Tulip,35000
+7,Tulip Merah,Merah,Tulip,35000
+8,Anggrek Bulan,Putih,Anggrek,60000
+9,Anggrek Ungu,Ungu,Anggrek,65000
+10,Bunga Matahari,Kuning,Matahari,20000
+11,Baby Breath,Putih,Pengisi,15000
+12,Krisan Putih,Putih,Krisan,12000
+13,Krisan Kuning,Kuning,Krisan,12000
+14,Gerbera Oranye,Oranye,Gerbera,15000
+15,Gerbera Pink,Pink,Gerbera,15000
+16,Carnation Merah Muda,Pink,Carnation,18000
+17,Lavender,Ungu,Lavender,22000
+18,Peony Pink,Pink,Peony,70000
+19,Hydrangea Biru,Biru,Hydrangea,40000
+20,Daun Eucalyptus,Hijau,Daun,10000
+21,Daun Salal,Hijau,Daun,8000
+22,Sedap Malam,Putih,Sedap Malam,18000
